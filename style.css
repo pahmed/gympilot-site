@@ -7,4 +7,9 @@ a{color:#b79cff}
 .muted{color:#a69fbd;font-size:15px}
 header{display:flex;align-items:center;gap:14px;margin-bottom:32px}
 header img{width:56px;height:56px;border-radius:13px}
+nav{margin-bottom:28px}
 nav a{margin-right:16px}
+h3{font-size:17px;margin:24px 0 4px}
+h3+p{margin-top:0}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:28px 0}
+.shots img{width:100%;height:auto;border-radius:16px}
