@@ -1,36 +1,36 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>GymPilot Privacy Policy</title>
-<meta name="description" content="How the GymPilot iPhone app handles your workouts, body stats, AI coach messages and API key.">
+<meta name="description" content="How the GymPilot iPhone app handles your workouts, body stats, AI coach messages and usage data.">
 <link rel="canonical" href="https://pahmed.github.io/gympilot-site/privacy.html"><link rel="icon" href="icon.png">
 <link rel="stylesheet" href="style.css"></head>
 <body><main>
 <header><img src="icon.png" alt=""><div><strong>GymPilot</strong><br><span class="muted">AI strength coach and workout log</span></div></header>
 <nav><a href="index.html">Home</a><a href="index.html#support">Support</a><a href="privacy.html">Privacy Policy</a></nav>
 <h1>Privacy Policy</h1>
-<p class="muted">Last updated: 23 December 2026</p>
+<p class="muted">Last updated: 25 December 2026</p>
 <p>This policy explains what happens to your information when you use the GymPilot app.</p>
 <h2>Your data stays on your device</h2>
-<p>Your profile, workouts, plans, body measurements and progress are stored only on your iPhone. GymPilot has no accounts and runs no servers that store your data. We cannot see it. The app has no ads, no analytics and no tracking.</p>
+<p>Your profile, workouts, plans, body measurements and progress are stored on your iPhone. GymPilot has no accounts and does not store them on a server. They leave your phone only if you use the AI coach, as described below. The app has no ads and does not track you across other apps or websites.</p>
+<h2>Usage data and crash reports</h2>
+<p>At the end of setup, the app asks whether you want to share usage data and crash reports. Nothing is sent unless you say yes. You can change your answer at any time in Profile, Privacy.</p>
+<p>If you say yes, the app sends: which screens and features you use and when (for example that you asked the coach something, rated an answer or reached the daily limit), crashes and errors, your phone model, iOS version, language and app version, and a random ID made by the app. It does not send your name, email, workouts, weights, body measurements or goals, or anything you or the coach wrote. We use it only to understand how the app is used, compare versions of a feature and fix problems.</p>
+<p>This data is processed for us by PostHog on servers in the European Union, under its <a href="https://posthog.com/privacy">privacy policy</a>, and kept for up to one year. Turning sharing off, or using Delete all data, stops it and deletes the random ID from your phone. Data already sent carries only that random ID, so we cannot tell which of it is yours.</p>
+<h2>Feedback</h2>
+<p>If you send feedback from the app, we receive the type of feedback, your message, your email address if you add it, and your app and system version. It is sent only when you tap Send, is stored with PostHog in the European Union, and is used only to answer you and improve the app.</p>
 <h2>The AI coach</h2>
-<p>The coach is optional. Nothing is sent to an AI provider until you allow it on the data sharing screen, which appears before the first coach request.</p>
-<p>When you use the coach, GymPilot sends your message (or voice recording) together with the context the coach needs to answer: your goal and experience, your current plan, your recent workouts, and your age, sex, height and body weight if you entered them. This goes directly from your device to the AI provider you chose in Profile, AI coach, using your own API key:</p>
-<ul>
-<li>Anthropic (Claude): <a href="https://www.anthropic.com/legal/privacy">privacy policy</a></li>
-<li>OpenAI (ChatGPT): <a href="https://openai.com/policies/privacy-policy">privacy policy</a></li>
-<li>Google (Gemini): <a href="https://policies.google.com/privacy">privacy policy</a></li>
-</ul>
-<p>That provider processes the request under its own privacy policy and API terms. GymPilot does not receive, store or read your coach messages. Your consent is saved for that provider only; if you switch provider, the app asks again. You can withdraw consent at any time in Profile, AI coach, Data sharing.</p>
-<h2>Your API key</h2>
-<p>Your API key is stored in the iOS Keychain on your device. It is never included in backups or exports and is sent only to the provider it belongs to.</p>
-<h2>Microphone</h2>
-<p>The microphone is used only when you tap the mic button to ask the coach a question. The recording is sent to your chosen provider to turn it into text, under the same consent as above. Voice input works with a Gemini or OpenAI key.</p>
+<p>The coach is optional and only for people aged 18 and over. The app checks the age in your profile. If you haven't given one, it asks if you are 18 or older, and your answer stays on your phone. Under-18s can use everything else in the app. The coach uses Claude, an AI made by Anthropic. Nothing is sent until you allow it on the data sharing screen, which appears before the first coach request and names the company.</p>
+<p>When you ask the coach something, or get a note after a workout, the app sends your message together with what the coach needs to answer: the recent messages in that chat, your goal and experience, your current plan, your recent workouts, and your age, sex, height and body weight if you entered them. It does not send your name or email. Please don't type anything into the chat that you don't want to share.</p>
+<p><strong>Our server.</strong> The request goes through a small GymPilot server, run on Cloudflare, which passes it to Anthropic and passes the answer back. It does not store or log your messages or training details. To keep the coach free for everyone, it counts how many requests each app makes per day, under a random ID made by the app. Those counts are erased every day. Cloudflare also handles your IP address to deliver the request and to stop floods of requests, under its <a href="https://www.cloudflare.com/privacypolicy/">privacy policy</a>.</p>
+<p><strong>Anthropic.</strong> Anthropic processes the request to write the answer. It says it <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">deletes requests like these within 30 days</a>, with some exceptions such as misuse, and <a href="https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training">does not use them to train its models</a> by default. See its <a href="https://www.anthropic.com/legal/privacy">privacy policy</a>. The random ID is not passed on to Anthropic.</p>
+<p>Your chat history is kept on your iPhone. If we ever change the AI company, the app asks for your permission again before sending anything to the new one. You can withdraw permission at any time in Profile, AI coach, Data sharing.</p>
+<p>If a message mentions self-harm or a medical emergency, the app shows help information. It does not alert anyone.</p>
 <h2>Backups and export</h2>
 <p>If iCloud Backup is on, iOS may include GymPilot's data in your device backup. Exports are files you create and share yourself.</p>
 <h2>Deleting your data</h2>
-<p>Profile, then Delete all data, removes everything, including your API key and your consent. Deleting the app also removes its data from the device.</p>
+<p>Profile, then Delete all data, removes everything on your phone, including your coach chat and your permissions. Deleting the app also removes its data from the device.</p>
 <h2>Children</h2>
-<p>GymPilot is not directed at children under 13.</p>
+<p>GymPilot is not directed at children under 13. The AI coach is not available to anyone who gives an age under 18 or says they are under 18, so nothing is sent to the AI company for them.</p>
 <h2>Changes</h2>
 <p>If this policy changes, the new version will be posted on this page with a new date.</p>
 <h2>Contact</h2>
