@@ -13,3 +13,15 @@ h3{font-size:17px;margin:24px 0 4px}
 h3+p{margin-top:0}
 .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:28px 0}
 .shots img{width:100%;height:auto;border-radius:16px}
+li{margin:6px 0}
+.demo{display:block;width:100%;height:auto;border-radius:16px;margin:24px 0}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0}
+.pair figure{margin:0}
+.pair img,.cards img{display:block;width:100%;height:auto;border-radius:12px}
+figcaption{color:#a69fbd;font-size:15px;margin-top:6px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px;margin:20px 0}
+.cards span{display:block;margin-top:6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;margin:12px 0}
+caption{text-align:left;color:#a69fbd;font-size:15px;margin-bottom:6px}
+th,td{text-align:left;padding:8px 12px 8px 0;border-bottom:1px solid #38324d;vertical-align:top}
